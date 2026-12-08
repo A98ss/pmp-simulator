@@ -1,0 +1,428 @@
+[
+  {
+    "id": "preplab-b002-001",
+    "task": "people-2",
+    "domain": "people",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "A hybrid project must complete integration in three weeks. The hardware lead and software lead each insist that the other team own a failing interface test. The interface responsibility was never assigned in the integrated plan. Both leads are willing to meet, but each proposes escalating the dispute to the sponsor. What should the project manager do next?",
+    "options": [
+      "Ask the sponsor to allocate accountability based on each lead’s authority",
+      "Facilitate a joint review of the interface and agree on test ownership and acceptance criteria",
+      "Assign test ownership to the team controlling the interface specification",
+      "Ask the leads to agree on a compromise and report the decision at the next status meeting"
+    ],
+    "answer": 1,
+    "explanation": "Joint review addresses the missing responsibility and aligns technical acceptance before escalation. Sponsor allocation is premature; controlling the specification does not establish ownership; delegating the dispute without a facilitated resolution risks further delay.",
+    "type": "single",
+    "ar": {
+      "question": "يجب إكمال التكامل في مشروع هجين خلال ثلاثة أسابيع. يصر قائدا فريقي الأجهزة والبرمجيات على أن الفريق الآخر مسؤول عن اختبار واجهة الربط الذي فشل. لم تُحدَّد المسؤولية عن الواجهة في الخطة المتكاملة. كلاهما مستعد للاجتماع، لكنه يقترح تصعيد الخلاف إلى الراعي. ما الإجراء التالي الأنسب لمدير المشروع؟",
+      "options": [
+        "يطلب من الراعي تحديد المساءلة وفق صلاحية كل قائد",
+        "يسهّل مراجعة مشتركة للواجهة والاتفاق على مسؤولية الاختبار ومعايير القبول",
+        "يسند مسؤولية الاختبار إلى الفريق المتحكم في مواصفات الواجهة",
+        "يطلب من القائدين التوصل إلى حل وسط وإبلاغه بالقرار في اجتماع الحالة القادم"
+      ],
+      "explanation": "تعالج المراجعة المشتركة غياب المسؤولية وتوحد معايير القبول الفنية قبل التصعيد. إسناد القرار للراعي سابق لأوانه، والتحكم في المواصفات لا يحدد المسؤولية بالضرورة، وترك الخلاف للقائدين دون تسهيل حلّه قد يسبب تأخيراً إضافياً."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; people-2"
+  },
+  {
+    "id": "preplab-b002-002",
+    "task": "people-3",
+    "domain": "people",
+    "approach": "agile",
+    "difficulty": "hard",
+    "question": "An agile team has met its sprint goal for four consecutive sprints, but two senior developers make nearly all design decisions. In the retrospective, newer members say they avoid proposing alternatives because past ideas were dismissed quickly. The product owner is concerned that changing the current working arrangement may reduce velocity. What is the best response?",
+    "options": [
+      "Agree with the product owner to retain the decision model until velocity declines",
+      "Introduce rotating design authority and have the project manager settle disputed decisions",
+      "Facilitate a team agreement on inclusive design discussions and inspect its effects in subsequent retrospectives",
+      "Set individual contribution targets for design decisions and report them to the product owner"
+    ],
+    "answer": 2,
+    "explanation": "An inclusive working agreement restores psychological safety while allowing the team to inspect and adapt. Waiting for velocity to fall ignores the issue; manager arbitration undermines self-management; individual quotas can encourage performative contributions rather than collaboration.",
+    "type": "single",
+    "ar": {
+      "question": "حقق فريق رشيق (Agile) هدف السبرنت لأربع دورات متتالية، لكن مطورين خبيرين يتخذان معظم قرارات التصميم. في الاجتماع الاستعادي، ذكر الأعضاء الجدد أنهم يتجنبون اقتراح البدائل لأن أفكارهم السابقة استُبعدت بسرعة. يخشى مالك المنتج أن يؤدي تغيير أسلوب العمل الحالي إلى انخفاض سرعة الإنجاز. ما الاستجابة الأنسب؟",
+      "options": [
+        "يتفق مع مالك المنتج على إبقاء نموذج القرار حتى تنخفض سرعة الإنجاز",
+        "يطبق تناوب صلاحية قرارات التصميم ويتولى مدير المشروع حسم الخلافات",
+        "يسهّل اتفاق الفريق على مناقشات تصميم شاملة للجميع ويفحص أثره في الاجتماعات الاستعادية اللاحقة",
+        "يحدد أهداف مساهمة فردية في قرارات التصميم ويرفعها إلى مالك المنتج"
+      ],
+      "explanation": "يعزز اتفاق العمل الشامل الأمان النفسي ويتيح للفريق الفحص والتكيف. انتظار انخفاض السرعة يتجاهل المشكلة، وحسم المدير للخلافات يضعف الإدارة الذاتية، وقد تشجع الأهداف الفردية مساهمات شكلية بدلاً من التعاون."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; people-3"
+  },
+  {
+    "id": "preplab-b002-003",
+    "task": "people-5",
+    "domain": "people",
+    "approach": "predictive",
+    "difficulty": "hard",
+    "question": "A signed acceptance plan requires 99.5% service availability. During user acceptance testing, the operations director states that 99.9% was promised in an early executive presentation. Meeting the higher target would require a design change. The director has formal acceptance authority. What should the project manager do first?",
+    "options": [
+      "Review the agreed requirements and presentation with the director to establish the source and impact of the discrepancy",
+      "Submit a change request for 99.9% availability before meeting the director",
+      "Ask the sponsor to enforce the signed acceptance plan",
+      "Record 99.9% as an operational improvement after the current project closes"
+    ],
+    "answer": 0,
+    "explanation": "Clarify the conflicting expectations and establish impact before deciding whether a formal change is needed. A change request assumes the discrepancy is resolved; sponsor intervention is premature; deferring improvement without agreement may leave acceptance blocked.",
+    "type": "single",
+    "ar": {
+      "question": "تنص خطة القبول الموقعة على توفر الخدمة بنسبة 99.5%. أثناء اختبار قبول المستخدم، ذكر مدير العمليات أن عرضاً تنفيذياً مبكراً تضمن وعداً بنسبة 99.9%. يتطلب تحقيق النسبة الأعلى تغييراً في التصميم. مدير العمليات هو صاحب صلاحية القبول الرسمية. ماذا يفعل مدير المشروع أولاً؟",
+      "options": [
+        "يراجع المتطلبات المتفق عليها والعرض مع مدير العمليات لتحديد مصدر الاختلاف وأثره",
+        "يقدم طلب تغيير إلى نسبة 99.9% قبل الاجتماع مع مدير العمليات",
+        "يطلب من الراعي إلزام مدير العمليات بخطة القبول الموقعة",
+        "يسجل نسبة 99.9% كتحسين تشغيلي بعد إغلاق المشروع الحالي"
+      ],
+      "explanation": "يجب توضيح التوقعات المتعارضة وتحديد الأثر قبل تقرير الحاجة إلى تغيير رسمي. طلب التغيير يفترض حسم الاختلاف، وتدخل الراعي سابق لأوانه، وتأجيل التحسين دون اتفاق قد يمنع القبول."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; people-5"
+  },
+  {
+    "id": "preplab-b002-004",
+    "task": "people-7",
+    "domain": "people",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "A supplier’s contract includes a final knowledge-transfer workshop. Its two specialists will be reassigned six weeks before that workshop. The internal team has access to documentation but has never performed a recovery procedure. The contract permits an earlier workshop by mutual agreement. Which two actions best reduce the transition risk? (Choose two.)",
+    "options": [
+      "Request a written extension of support and leave the workshop at its scheduled date",
+      "Negotiate earlier hands-on knowledge-transfer sessions with the supplier",
+      "Have the internal team execute recovery exercises while the specialists can observe and correct them",
+      "Add more technical documents to the handover package and obtain written confirmation of receipt"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "Earlier transfer plus observed practice preserves expertise and verifies capability. Extended support alone does not establish competence before reassignment; documentation receipt does not demonstrate recovery readiness.",
+    "type": "multi",
+    "ar": {
+      "question": "يتضمن عقد مورد ورشة نهائية لنقل المعرفة. سيُعاد تكليف خبيريه قبل موعد الورشة بستة أسابيع. يستطيع الفريق الداخلي الاطلاع على الوثائق لكنه لم ينفذ إجراء استعادة الخدمة من قبل. يسمح العقد بتقديم موعد الورشة باتفاق الطرفين. ما الإجراءان الأنسب لتقليل مخاطر الانتقال؟ (اختر إجابتين.)",
+      "options": [
+        "يطلب تمديداً مكتوباً للدعم ويبقي الورشة في موعدها",
+        "يتفاوض مع المورد على جلسات عملية مبكرة لنقل المعرفة",
+        "يكلف الفريق الداخلي بتنفيذ تمارين الاستعادة بينما يستطيع الخبراء مراقبتها وتصحيحها",
+        "يضيف وثائق تقنية إلى حزمة التسليم ويحصل على تأكيد مكتوب باستلامها"
+      ],
+      "explanation": "يحافظ النقل المبكر والممارسة تحت إشراف الخبراء على المعرفة ويتحققان من الكفاءة. تمديد الدعم وحده لا يثبت الكفاءة قبل إعادة تكليف الخبراء، واستلام الوثائق لا يثبت جاهزية الاستعادة."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; people-7"
+  },
+  {
+    "id": "preplab-b002-005",
+    "task": "people-8",
+    "domain": "people",
+    "approach": "predictive",
+    "difficulty": "medium",
+    "question": "A project sends a detailed weekly dashboard to all stakeholders. A decision maker repeatedly misses approval deadlines, although the dashboard clearly contains the approval requests. In a meeting, the decision maker says they read only the executive summary and did not realize their action was required. What should the project manager do?",
+    "options": [
+      "Shorten the entire dashboard for all stakeholders",
+      "Update the communications approach to send targeted decision requests with owners and deadlines, then confirm effectiveness",
+      "Ask the sponsor to enforce the approval deadlines in the current dashboard",
+      "Increase dashboard frequency and highlight all pending approvals in each issue"
+    ],
+    "answer": 1,
+    "explanation": "Tailoring communication to the decision maker’s needs addresses the identified cause and verifies effectiveness. Shortening everyone’s dashboard may remove useful detail; escalation and more frequent dashboards do not directly address the channel and action visibility problem.",
+    "type": "single",
+    "ar": {
+      "question": "يرسل المشروع لوحة مؤشرات أسبوعية مفصلة لجميع أصحاب المصلحة. يتجاوز أحد أصحاب القرار مواعيد الموافقات مراراً، رغم وجود الطلبات بوضوح في اللوحة. أوضح في اجتماع أنه يقرأ الملخص التنفيذي فقط ولم يدرك أن إجراءً مطلوب منه. ما الذي ينبغي على مدير المشروع فعله؟",
+      "options": [
+        "يختصر لوحة المؤشرات بالكامل لجميع أصحاب المصلحة",
+        "يحدّث أسلوب التواصل لإرسال طلبات قرار موجهة تحدد المسؤول والموعد، ثم يتحقق من فعاليته",
+        "يطلب من الراعي إلزام صاحب القرار بالمواعيد المحددة في اللوحة الحالية",
+        "يزيد تكرار إرسال اللوحة ويبرز جميع الموافقات المعلقة في كل إصدار"
+      ],
+      "explanation": "يعالج تخصيص التواصل لاحتياجات صاحب القرار السبب المحدد ويتحقق من الفعالية. قد يحذف اختصار اللوحة للجميع تفاصيل مفيدة، ولا يعالج التصعيد أو زيادة التكرار مباشرة مشكلة قناة التواصل ووضوح الإجراء المطلوب."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; people-8"
+  },
+  {
+    "id": "preplab-b002-006",
+    "task": "process-1",
+    "domain": "process",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "A hospital project uses predictive governance for facility approvals and agile delivery for its scheduling software. A fixed regulatory review requires evidence from two software increments. The software team’s release forecast now places the second increment after the review, although its product backlog remains on track for the eventual launch. What should the project manager do next?",
+    "options": [
+      "Move the regulatory review date to the software team’s forecast date",
+      "Work with the product owner and regulatory team to identify evidence dependencies and replan integrated delivery",
+      "Add the second increment to the current sprint without changing its sprint goal",
+      "Maintain the existing plans because the forecast launch date remains unchanged"
+    ],
+    "answer": 1,
+    "explanation": "The integrated plan must reconcile incremental delivery with regulatory dependencies. Moving the review assumes it is negotiable; adding work to a sprint without team agreement may undermine the goal; the launch forecast alone ignores the interim approval constraint.",
+    "type": "single",
+    "ar": {
+      "question": "يستخدم مشروع مستشفى حوكمة تنبؤية لموافقات المنشأة وتسليماً رشيقاً لبرنامج المواعيد. تتطلب مراجعة تنظيمية ثابتة الموعد أدلة من زيادتين برمجيتين. أصبح توقع إصدار الزيادة الثانية بعد موعد المراجعة، رغم أن قائمة أعمال المنتج ما زالت على المسار لتحقيق الإطلاق النهائي. ماذا يفعل مدير المشروع تالياً؟",
+      "options": [
+        "ينقل موعد المراجعة التنظيمية إلى تاريخ توقع فريق البرمجيات",
+        "يتعاون مع مالك المنتج والفريق التنظيمي لتحديد تبعيات الأدلة وإعادة تخطيط التسليم المتكامل",
+        "يضيف الزيادة الثانية إلى السبرنت الحالي دون تغيير هدفه",
+        "يبقي الخطط الحالية لأن توقع موعد الإطلاق لم يتغير"
+      ],
+      "explanation": "يجب أن توفق الخطة المتكاملة بين التسليم التدريجي والتبعيات التنظيمية. نقل المراجعة يفترض إمكانية تغييرها، وإضافة العمل دون اتفاق الفريق قد تضر هدف السبرنت، والتركيز على موعد الإطلاق وحده يتجاهل قيد الموافقة المرحلية."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; process-1"
+  },
+  {
+    "id": "preplab-b002-007",
+    "task": "process-3",
+    "domain": "process",
+    "approach": "agile",
+    "difficulty": "hard",
+    "question": "A product increment meets every acceptance criterion. During a pilot, usage data shows that customers abandon the new workflow at a step that was not changed by the increment. The next sprint is planned around a feature with strong stakeholder support but uncertain benefit. What should the project manager facilitate?",
+    "options": [
+      "Ask the team to optimize the unchanged step before discussing the backlog",
+      "Work with the product owner to inspect pilot evidence, reassess expected value and reorder the backlog if warranted",
+      "Complete the supported feature first and evaluate adoption at the end of the release",
+      "Request a new acceptance criterion requiring higher adoption before closing the completed increment"
+    ],
+    "answer": 1,
+    "explanation": "Pilot evidence should inform value-based backlog decisions with the product owner. Directly assigning a solution bypasses prioritization; delaying review can waste capacity; retroactively changing acceptance does not address the next value decision.",
+    "type": "single",
+    "ar": {
+      "question": "حققت زيادة من المنتج جميع معايير القبول. أظهرت بيانات التشغيل التجريبي أن العملاء يتركون مسار العمل عند خطوة لم تتغير ضمن الزيادة. خُطط للسبرنت التالي حول خاصية تحظى بدعم قوي من أصحاب المصلحة لكن منفعتها غير مؤكدة. ما الذي ينبغي لمدير المشروع تسهيله؟",
+      "options": [
+        "يطلب من الفريق تحسين الخطوة غير المعدلة قبل مناقشة قائمة الأعمال",
+        "يتعاون مع مالك المنتج لفحص أدلة التجربة وإعادة تقييم القيمة المتوقعة وإعادة ترتيب قائمة الأعمال عند الحاجة",
+        "يكمل الخاصية المدعومة أولاً ويقيّم التبني في نهاية الإصدار",
+        "يطلب معيار قبول جديداً يشترط تبنياً أعلى قبل إغلاق الزيادة المكتملة"
+      ],
+      "explanation": "ينبغي استخدام أدلة التجربة في قرارات الأولوية المبنية على القيمة بالتعاون مع مالك المنتج. تحديد حل مباشرة يتجاوز تحديد الأولويات، وتأجيل المراجعة قد يهدر القدرة، وتغيير القبول بأثر رجعي لا يعالج قرار القيمة التالي."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; process-3"
+  },
+  {
+    "id": "preplab-b002-008",
+    "task": "process-5",
+    "domain": "process",
+    "approach": "predictive",
+    "difficulty": "hard",
+    "question": "A fixed-price supplier delivers a component that passes the contract’s specified tests. A new internal integration test reveals a performance limitation, but the requirement was not included in the procurement statement of work. The team needs a revised component to meet an approved project requirement. What should the project manager do next?",
+    "options": [
+      "Issue a nonconformance notice requiring replacement at the supplier’s expense",
+      "Accept the component and transfer the integration risk to operations",
+      "Review the contract and project requirement with procurement, assess options and negotiate a formal contract change if necessary",
+      "Authorize the supplier’s proposed redesign under the existing purchase order and reconcile costs later"
+    ],
+    "answer": 2,
+    "explanation": "The supplier met the stated contract tests; the project’s unmet requirement must be addressed through contract review and authorized change. A nonconformance claim lacks the stated contractual basis; transfer does not solve the requirement; redesign before authorization creates contractual exposure.",
+    "type": "single",
+    "ar": {
+      "question": "سلّم مورد بعقد سعر ثابت مكوناً اجتاز الاختبارات المحددة في العقد. كشف اختبار تكامل داخلي جديد عن قصور في الأداء، لكن المتطلب لم يكن مضمناً في بيان عمل المشتريات. يحتاج الفريق مكوناً معدلاً لتحقيق متطلب مشروع معتمد. ماذا يفعل مدير المشروع تالياً؟",
+      "options": [
+        "يصدر إشعار عدم مطابقة يطلب الاستبدال على نفقة المورد",
+        "يقبل المكون وينقل مخاطر التكامل إلى العمليات",
+        "يراجع العقد ومتطلب المشروع مع المشتريات ويقيّم الخيارات ويتفاوض على تعديل رسمي للعقد عند الحاجة",
+        "يصرح بإعادة التصميم المقترحة ضمن أمر الشراء الحالي ويسوي التكاليف لاحقاً"
+      ],
+      "explanation": "حقق المورد الاختبارات التعاقدية المحددة؛ ويجب معالجة متطلب المشروع غير المحقق بمراجعة العقد والتغيير المعتمد. لا يستند إشعار عدم المطابقة إلى أساس تعاقدي واضح، ونقل المخاطر لا يحقق المتطلب، والتصريح قبل الاعتماد يسبب تعرضاً تعاقدياً."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; process-5"
+  },
+  {
+    "id": "preplab-b002-009",
+    "task": "process-6",
+    "domain": "process",
+    "approach": "predictive",
+    "difficulty": "hard",
+    "question": "At a review, BAC is $1,200,000, EV is $480,000 and AC is $600,000. The remaining work is similar to completed work, and the team expects the current cost efficiency to continue. Management reserve is excluded. What forecast should the project manager present?",
+    "options": [
+      "$1,320,000, assuming remaining work follows the original budget",
+      "$1,500,000, assuming the current cost performance continues",
+      "$1,440,000, using the current cost variance as a percentage of BAC",
+      "$1,080,000, subtracting the current cost variance from BAC"
+    ],
+    "answer": 1,
+    "explanation": "CPI = 480,000/600,000 = 0.8; EAC = BAC/CPI = $1,500,000. $1,320,000 assumes future work at planned efficiency. $1,440,000 and $1,080,000 do not apply the given continuation assumption correctly.",
+    "type": "single",
+    "ar": {
+      "question": "عند المراجعة، بلغت الميزانية عند الإكمال (BAC) 1,200,000 دولار، والقيمة المكتسبة (EV) 480,000 دولار، والتكلفة الفعلية (AC) 600,000 دولار. العمل المتبقي مماثل للمكتمل ويتوقع الفريق استمرار كفاءة التكلفة الحالية. احتياطي الإدارة مستبعد. ما التوقع الذي ينبغي أن يعرضه مدير المشروع؟",
+      "options": [
+        "1,320,000 دولار، بافتراض تنفيذ العمل المتبقي وفق الميزانية الأصلية",
+        "1,500,000 دولار، بافتراض استمرار أداء التكلفة الحالي",
+        "1,440,000 دولار، باستخدام انحراف التكلفة الحالي كنسبة من الميزانية عند الإكمال",
+        "1,080,000 دولار، بطرح مقدار انحراف التكلفة الحالي من الميزانية عند الإكمال"
+      ],
+      "explanation": "مؤشر أداء التكلفة = 480,000 ÷ 600,000 = 0.8. التقدير عند الإكمال = 1,200,000 ÷ 0.8 = 1,500,000 دولار. مبلغ 1,320,000 يفترض كفاءة مخططة مستقبلاً، والمبلغان الآخران لا يطبقان افتراض استمرار الأداء تطبيقاً صحيحاً."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; process-6"
+  },
+  {
+    "id": "preplab-b002-010",
+    "task": "process-8",
+    "domain": "process",
+    "approach": "predictive",
+    "difficulty": "hard",
+    "question": "A project has two parallel paths after the same milestone: A–B lasts 14 days and C–D lasts 12 days. Both must finish before release, which has no remaining float. A supplier delay adds three days to C. Crashing B by two days costs $8,000; crashing D by one day costs $3,000. Both options are feasible and have no side effects. Which action restores the original release date at minimum incremental cost?",
+    "options": [
+      "Crash B by two days only",
+      "Crash D by one day only",
+      "Crash both B and D",
+      "Rebaseline the release date by one day without crashing either path"
+    ],
+    "answer": 1,
+    "explanation": "The paths become 14 and 15 days, so C–D is now critical. Reducing D by one day restores both paths to 14 days at $3,000. Crashing B cannot shorten C–D; crashing both costs more; rebaselining does not restore the original date.",
+    "type": "single",
+    "ar": {
+      "question": "للمشروع مساران متوازيان بعد معلم مشترك: يستغرق A–B أربعة عشر يوماً ويستغرق C–D اثني عشر يوماً. يجب إكمالهما قبل الإطلاق ولا يوجد سماح زمني متبقٍ للإطلاق. أضاف تأخر مورد ثلاثة أيام إلى C. يكلف تسريع B يومين 8,000 دولار وتسريع D يوماً واحداً 3,000 دولار. كلا الخيارين ممكن بلا آثار جانبية. أي إجراء يعيد موعد الإطلاق الأصلي بأقل تكلفة إضافية؟",
+      "options": [
+        "يسرّع B يومين فقط",
+        "يسرّع D يوماً واحداً فقط",
+        "يسرّع B وD معاً",
+        "يعدّل خط أساس الإطلاق بيوم واحد دون تسريع أي مسار"
+      ],
+      "explanation": "أصبح المساران 14 و15 يوماً، فأصبح C–D حرجاً. تقليص D يوماً يعيد المسارين إلى 14 يوماً بتكلفة 3,000 دولار. تسريع B لا يقصر C–D، وتسريع الاثنين أعلى تكلفة، وتعديل خط الأساس لا يعيد الموعد الأصلي."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; process-8"
+  },
+  {
+    "id": "preplab-b002-011",
+    "task": "process-9",
+    "domain": "process",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "A dashboard reports 92% completion because most work packages are closed. The remaining packages include integration and security testing, each with unresolved dependencies. The sponsor interprets 92% as evidence that the release is almost ready. Which two changes best improve the usefulness of the status report? (Choose two.)",
+    "options": [
+      "Replace percentage completion with team utilization as the main readiness measure",
+      "Report forecast completion and dependency risks for remaining critical work",
+      "Include evidence of integration and security acceptance readiness against release criteria",
+      "Keep the percentage but classify all remaining work packages as equally urgent"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "Forecasts and dependency risks reveal the remaining schedule exposure; acceptance evidence measures actual release readiness. Utilization does not measure outcomes, and equal urgency obscures critical dependencies.",
+    "type": "multi",
+    "ar": {
+      "question": "تعرض لوحة المؤشرات اكتمالاً بنسبة 92% لأن معظم حزم العمل مغلقة. تشمل الحزم المتبقية اختبارات التكامل والأمن، ولكل منها تبعيات غير محلولة. يفسر الراعي نسبة 92% كدليل على قرب جاهزية الإطلاق. ما التعديلان الأنسب لتحسين فائدة تقرير الحالة؟ (اختر إجابتين.)",
+      "options": [
+        "يستبدل نسبة الإنجاز بمعدل استخدام وقت الفريق كمقياس الجاهزية الرئيسي",
+        "يعرض توقع الإكمال ومخاطر التبعيات للأعمال الحرجة المتبقية",
+        "يضمّن أدلة جاهزية قبول التكامل والأمن مقارنة بمعايير الإطلاق",
+        "يبقي النسبة ويصنف جميع حزم العمل المتبقية بدرجة إلحاح متساوية"
+      ],
+      "explanation": "تكشف توقعات الإكمال ومخاطر التبعيات التعرض الزمني المتبقي، وتقيس أدلة القبول جاهزية الإطلاق الفعلية. استخدام وقت الفريق لا يقيس النتائج، وتساوي الإلحاح يخفي التبعيات الحرجة."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; process-9"
+  },
+  {
+    "id": "preplab-b002-012",
+    "task": "business-1",
+    "domain": "business",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "A steering committee approved a benefit target and delegated scope trade-offs within a defined cost tolerance to the project manager. A proposed trade-off is within that cost tolerance but would remove a capability required to achieve the approved benefit target. What should the project manager do?",
+    "options": [
+      "Approve it within delegated cost authority and update the benefits forecast",
+      "Reject it permanently because the original benefit target is approved",
+      "Assess the impact with relevant stakeholders and refer the decision to the governance body responsible for benefit changes",
+      "Ask the product owner to approve it as a backlog reprioritization"
+    ],
+    "answer": 2,
+    "explanation": "Cost delegation does not necessarily authorize changes to approved benefits. Assess the value impact and seek the correct governance decision. Immediate approval exceeds the stated delegation; permanent rejection prevents evaluation; backlog authority cannot override benefit governance.",
+    "type": "single",
+    "ar": {
+      "question": "اعتمدت لجنة توجيهية هدف منفعة وفوضت مدير المشروع بإجراء مفاضلات في النطاق ضمن حد تكلفة معين. تقع مفاضلة مقترحة ضمن الحد لكنها ستلغي قدرة لازمة لتحقيق هدف المنفعة المعتمد. ماذا يفعل مدير المشروع؟",
+      "options": [
+        "يعتمد المفاضلة ضمن صلاحية التكلفة المفوضة ويحدّث توقع المنفعة",
+        "يرفضها نهائياً لأن هدف المنفعة الأصلي معتمد",
+        "يقيّم الأثر مع أصحاب المصلحة المعنيين ويحيل القرار إلى جهة الحوكمة المسؤولة عن تغيير المنافع",
+        "يطلب من مالك المنتج اعتمادها كإعادة ترتيب لأولويات قائمة الأعمال"
+      ],
+      "explanation": "لا يعني تفويض التكلفة بالضرورة صلاحية تغيير المنافع المعتمدة. يجب تقييم أثر القيمة وطلب القرار من جهة الحوكمة المناسبة. الاعتماد الفوري يتجاوز التفويض المذكور، والرفض النهائي يمنع التقييم، وصلاحية قائمة الأعمال لا تلغي حوكمة المنافع."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; business-1"
+  },
+  {
+    "id": "preplab-b002-013",
+    "task": "business-2",
+    "domain": "business",
+    "approach": "agile",
+    "difficulty": "hard",
+    "question": "An agile product team uses an external AI service to summarize customer support records. A pre-release privacy review confirms that the current configuration transfers personal data to a region prohibited by a binding regulation. A compliant configuration is available but requires additional work. The product owner proposes releasing on time with a temporary waiver from the sponsor. What should the project manager do?",
+    "options": [
+      "Seek the sponsor’s waiver and document the remediation in the next sprint",
+      "Prevent the noncompliant release, involve privacy and technical stakeholders, and replan the compliant delivery",
+      "Release the feature to a limited customer group while monitoring transfer activity",
+      "Accept the product owner’s decision if the risk is recorded and communicated to customers"
+    ],
+    "answer": 1,
+    "explanation": "A sponsor waiver cannot override a binding regulation. Prevent release of the noncompliant configuration and coordinate a compliant alternative. Limited deployment still violates the stated restriction, and risk acceptance or disclosure does not remove the legal obligation.",
+    "type": "single",
+    "ar": {
+      "question": "يستخدم فريق منتج رشيق خدمة ذكاء اصطناعي خارجية لتلخيص سجلات دعم العملاء. أكدت مراجعة خصوصية قبل الإصدار أن الإعداد الحالي ينقل البيانات الشخصية إلى منطقة تحظرها لائحة ملزمة. يوجد إعداد متوافق لكنه يتطلب عملاً إضافياً. يقترح مالك المنتج الإصدار في الموعد بإعفاء مؤقت من الراعي. ما الذي ينبغي لمدير المشروع فعله؟",
+      "options": [
+        "يطلب إعفاء الراعي ويوثق المعالجة في السبرنت القادم",
+        "يمنع الإصدار غير المتوافق ويشرك مختصي الخصوصية والتقنية ويعيد تخطيط التسليم المتوافق",
+        "يطلق الخاصية لمجموعة محدودة من العملاء مع مراقبة نشاط نقل البيانات",
+        "يقبل قرار مالك المنتج إذا سُجلت المخاطر وأُبلغ العملاء بها"
+      ],
+      "explanation": "لا يستطيع إعفاء الراعي تجاوز لائحة ملزمة. يجب منع إصدار الإعداد غير المتوافق وتنسيق البديل المتوافق. يظل الإطلاق المحدود مخالفاً للقيد، وقبول المخاطر أو الإفصاح عنها لا يلغي الالتزام القانوني."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; business-2"
+  },
+  {
+    "id": "preplab-b002-014",
+    "task": "business-5",
+    "domain": "business",
+    "approach": "predictive",
+    "difficulty": "hard",
+    "question": "A risk response plan authorizes qualifying a backup supplier if the primary supplier’s production yield falls below 85% for two consecutive weeks. The latest two yields are 83% and 82%; no delivery has been missed. Qualification takes four weeks and is funded from the approved contingency reserve. What should the project manager do?",
+    "options": [
+      "Wait for a missed delivery before initiating the response",
+      "Seek sponsor approval to use the management reserve for supplier qualification",
+      "Activate the agreed response, update the risk information and monitor effectiveness",
+      "Replace the primary supplier immediately because the trigger has been reached"
+    ],
+    "answer": 2,
+    "explanation": "The predefined trigger has occurred, so activate the authorized qualification response and monitor it. Waiting ignores the trigger; management reserve is unnecessary under the stated funding; immediate replacement goes beyond the agreed response.",
+    "type": "single",
+    "ar": {
+      "question": "تصرح خطة الاستجابة للمخاطر بتأهيل مورد احتياطي إذا انخفض مردود إنتاج المورد الرئيسي دون 85% لأسبوعين متتاليين. بلغ المردود في آخر أسبوعين 83% و82%، ولم يتأخر أي تسليم بعد. يستغرق التأهيل أربعة أسابيع ويمول من احتياطي الطوارئ المعتمد. ما الذي ينبغي لمدير المشروع فعله؟",
+      "options": [
+        "ينتظر تأخر أحد التسليمات قبل بدء الاستجابة",
+        "يطلب اعتماد الراعي لاستخدام احتياطي الإدارة في تأهيل المورد",
+        "يفعّل الاستجابة المتفق عليها ويحدّث معلومات المخاطر ويراقب الفعالية",
+        "يستبدل المورد الرئيسي فوراً لأن محفز الاستجابة تحقق"
+      ],
+      "explanation": "تحقق المحفز المحدد مسبقاً، لذا يجب تفعيل استجابة التأهيل المعتمدة ومراقبتها. الانتظار يتجاهل المحفز، واحتياطي الإدارة غير لازم وفق التمويل المحدد، والاستبدال الفوري يتجاوز الاستجابة المتفق عليها."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; business-5"
+  },
+  {
+    "id": "preplab-b002-015",
+    "task": "business-8",
+    "domain": "business",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "A packaging project is expected to reduce waste and material cost. After the design baseline is approved, a new tax on the selected material is announced, effective before launch. The product owner suggests switching materials immediately; the sponsor suggests continuing to protect the schedule. The tax changes expected operating costs but does not prohibit the original material. What should the project manager do first?",
+    "options": [
+      "Implement the alternative material because the external change affects business value",
+      "Continue the approved design and address the tax in the next project",
+      "Assess the revised benefits and costs of both material options with relevant stakeholders, then use the applicable change process",
+      "Escalate the tax to the sponsor for a choice between material options without further analysis"
+    ],
+    "answer": 2,
+    "explanation": "The external change affects the business case, but the original design is still lawful. Assess value, costs and delivery impact before seeking a decision through governance. Immediate substitution bypasses analysis; continuing ignores changed economics; escalation without evidence does not support an informed decision.",
+    "type": "single",
+    "ar": {
+      "question": "يتوقع أن يقلل مشروع تغليف النفايات وتكلفة المواد. بعد اعتماد خط أساس التصميم، أُعلن عن ضريبة جديدة على المادة المختارة تسري قبل الإطلاق. يقترح مالك المنتج تبديل المادة فوراً، ويقترح الراعي الاستمرار لحماية الجدول. تغير الضريبة التكاليف التشغيلية المتوقعة لكنها لا تحظر المادة الأصلية. ماذا يفعل مدير المشروع أولاً؟",
+      "options": [
+        "ينفذ المادة البديلة لأن التغيير الخارجي يؤثر على قيمة الأعمال",
+        "يواصل التصميم المعتمد ويعالج الضريبة في المشروع التالي",
+        "يقيّم المنافع والتكاليف المحدثة لخيارَي المادة مع أصحاب المصلحة ثم يستخدم عملية التغيير المناسبة",
+        "يصعّد الضريبة إلى الراعي لاختيار المادة دون تحليل إضافي"
+      ],
+      "explanation": "يؤثر التغيير الخارجي على مبررات الأعمال لكن التصميم الأصلي لا يزال نظامياً. يجب تقييم القيمة والتكاليف وأثر التسليم قبل طلب القرار عبر الحوكمة. التبديل الفوري يتجاوز التحليل، والاستمرار يتجاهل الاقتصاديات الجديدة، والتصعيد دون أدلة لا يدعم قراراً مستنيراً."
+    },
+    "source": "Original practice item; PMI PMP ECO July 2026; business-8"
+  }
+]
