@@ -1,40 +1,111 @@
-          scripts = ['/*\n' + license_text.replace('*/','* /') + '\n*/'] + [download('js/data/' + name) for name in names]
+name: Deploy PMP Simulator
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/configure-pages@v5
+
+      - name: Bundle and validate question bank
+        run: |
+          python3 - <<'PY'
+          import urllib.request, json, re
+          from pathlib import Path
+
+          base = 'https://raw.githubusercontent.com/Sviless/pmp-2026-study-hub/501eb3426d243e40bec08a08ebd84b413bc076cb/'
+
+          def download(path):
+              with urllib.request.urlopen(base + path, timeout=60) as r:
+                  return r.read().decode('utf-8')
+
+          names = ['eco.js', 'cases.js', 'questions-people.js', 'questions-process.js', 'questions-business.js']
+
+          license_text = download('LICENSE')
+          scripts = ['/*\n' + license_text + '\n*/']
+          scripts += [download('js/data/' + name) for name in names]
+
           for file in sorted(Path('questions').glob('*.json')):
               rows = json.loads(file.read_text(encoding='utf-8'))
-              assert isinstance(rows, list), f'{file}: expected array'
+              assert isinstance(rows, list)
               scripts.append('window.QUESTION_BANK.push(...' + json.dumps(rows, ensure_ascii=True) + ');')
+
           bundle = '\n;\n'.join(scripts)
+
           checks = '''
           const ids = new Set(), stems = new Set();
           const tasks = new Set(ECO.tasks.map(t => t.id));
-          if (!Array.isArray(QUESTION_BANK) || !QUESTION_BANK.length) throw Error('Empty bank');
+          if (!Array.isArray(QUESTION_BANK) || !QUESTION_BANK.length)
+            throw Error('Empty bank');
+
           for (const q of QUESTION_BANK) {
-            const fail = m => { throw Error(String(q.id) + ': ' + m); };
-            if (typeof q.id !== 'string' || !q.id || ids.has(q.id)) fail('missing/duplicate ID');
+            if (!q.id || ids.has(q.id))
+              throw Error('Duplicate or missing ID: ' + q.id);
             ids.add(q.id);
-            if (typeof q.question !== 'string' || !q.question.trim()) fail('missing question');
-            const stem = (q.caseId || '') + ':' + q.question.trim().toLowerCase().replace(/\\s+/g,' ');
-            if (stems.has(stem)) fail('duplicate question text');
+
+            if (typeof q.question !== 'string' || !q.question.trim())
+              throw Error('Missing question: ' + q.id);
+
+            const stem = (q.caseId || '') + ':' + q.question.trim().toLowerCase().replace(/\\s+/g, ' ');
+            if (stems.has(stem))
+              throw Error('Duplicate question: ' + q.id);
             stems.add(stem);
-            if (!tasks.has(q.task) || q.domain !== q.task.split('-')[0]) fail('invalid task/domain');
-            if (!Array.isArray(q.options) || q.options.length < 2 || q.options.some(o => typeof o !== 'string' || !o.trim())) fail('invalid options');
-            const a = Array.isArray(q.answer) ? q.answer : [q.answer];
-            if (!a.length || new Set(a).size !== a.length || a.some(i => !Number.isInteger(i) || i < 0 || i >= q.options.length)) fail('invalid answer key');
-            if (typeof q.explanation !== 'string' || !q.explanation.trim()) fail('missing explanation');
-            if (q.ar && (typeof q.ar.question !== 'string' || !Array.isArray(q.ar.options) || q.ar.options.length !== q.options.length || typeof q.ar.explanation !== 'string')) fail('invalid Arabic translation');
+
+            if (!tasks.has(q.task) || q.domain !== q.task.split('-')[0])
+              throw Error('Invalid task: ' + q.id);
+
+            if (!Array.isArray(q.options) || q.options.length < 2 || q.options.some(o => typeof o !== 'string' || !o.trim()))
+              throw Error('Invalid options: ' + q.id);
+
+            const answers = Array.isArray(q.answer) ? q.answer : [q.answer];
+
+            if (!answers.length || new Set(answers).size !== answers.length || answers.some(i => !Number.isInteger(i) || i < 0 || i >= q.options.length))
+              throw Error('Invalid answer: ' + q.id);
+
+            if (typeof q.explanation !== 'string' || !q.explanation.trim())
+              throw Error('Missing explanation: ' + q.id);
+
+            if (q.ar && (typeof q.ar.question !== 'string' || !Array.isArray(q.ar.options) || q.ar.options.length !== q.options.length || typeof q.ar.explanation !== 'string'))
+              throw Error('Invalid Arabic translation: ' + q.id);
           }
+
           console.log('Verified questions:', QUESTION_BANK.length);
           '''
-          Path('bank-check.js').write_text('global.window=global;\n'+bundle+'\n'+checks,encoding='utf-8')
+
+          Path('bank-check.js').write_text('global.window=global;\n' + bundle + '\n' + checks, encoding='utf-8')
+
           html = Path('index.html').read_text(encoding='utf-8')
           marker = '<!-- BANK_BUNDLE -->'
-          assert html.count(marker) == 1, 'Missing bank marker'
+          assert html.count(marker) == 1
+
           bundle = re.sub(r'</script', lambda m: '<\\/' + m.group()[2:], bundle, flags=re.I)
+
           Path('site').mkdir(exist_ok=True)
-          Path('site/index.html').write_text(html.replace(marker,'<script>\n'+bundle+'\n</script>'),encoding='utf-8')
-          Path('site/LICENSE').write_text(license_text,encoding='utf-8')
+          Path('site/index.html').write_text(html.replace(marker, '<script>\n' + bundle + '\n</script>'), encoding='utf-8')
+          Path('site/LICENSE').write_text(license_text, encoding='utf-8')
           PY
+
           node bank-check.js
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
