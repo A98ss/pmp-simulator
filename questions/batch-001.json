@@ -1,0 +1,736 @@
+[
+  {
+    "id": "preplab-b001-001",
+    "task": "people-1",
+    "domain": "people",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "A logistics project has two success definitions: operations wants fewer late deliveries, while finance wants lower cost per shipment. Teams are prioritizing incompatible features. What should the project manager do first?",
+    "options": [
+      "Ask the sponsor to choose the cheaper solution",
+      "Facilitate agreement on shared outcomes, measures and trade-offs",
+      "Set separate delivery targets without reconciling them",
+      "Prioritize features with the shortest implementation time"
+    ],
+    "answer": 1,
+    "explanation": "A shared vision with explicit success measures resolves competing priorities before feature decisions.",
+    "type": "single",
+    "ar": {
+      "question": "لمشروع لوجستي تعريفان للنجاح: العمليات تريد تقليل تأخر التسليم، والمالية تريد خفض تكلفة الشحنة. أصبحت الفرق تعطي الأولوية لخصائص متعارضة. ماذا يفعل مدير المشروع أولاً؟",
+      "options": [
+        "يطلب من الراعي اختيار الحل الأقل تكلفة",
+        "يسهّل الاتفاق على نتائج مشتركة ومقاييس ومفاضلات",
+        "يحدد أهداف تسليم منفصلة دون التوفيق بينها",
+        "يعطي الأولوية للخصائص الأقصر تنفيذاً"
+      ],
+      "explanation": "الاتفاق على رؤية مشتركة ومقاييس نجاح واضحة يعالج تضارب الأولويات قبل اتخاذ قرارات الخصائص."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-002",
+    "task": "people-2",
+    "domain": "people",
+    "approach": "agile",
+    "difficulty": "hard",
+    "question": "Two engineers disagree on a technical design. Their debate has become personal, but neither design has been evaluated. What is the best initial response?",
+    "options": [
+      "Choose the design preferred by the senior engineer",
+      "Escalate the disagreement to HR immediately",
+      "Facilitate a respectful discussion using agreed technical criteria",
+      "Split the team so both designs can be built independently"
+    ],
+    "answer": 2,
+    "explanation": "Collaborative resolution separates personal tension from the technical decision and uses objective criteria.",
+    "type": "single",
+    "ar": {
+      "question": "اختلف مهندسان على تصميم تقني وتحول النقاش إلى خلاف شخصي، ولم يُقيّم أي من التصميمين. ما أفضل استجابة أولية؟",
+      "options": [
+        "يختار تصميم المهندس الأقدم",
+        "يصعّد الخلاف فوراً للموارد البشرية",
+        "يسهّل نقاشاً محترماً يستند إلى معايير تقنية متفق عليها",
+        "يقسم الفريق لتنفيذ التصميمين بصورة مستقلة"
+      ],
+      "explanation": "الحل التعاوني يفصل التوتر الشخصي عن القرار التقني ويستند إلى معايير موضوعية."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-003",
+    "task": "people-3",
+    "domain": "people",
+    "approach": "agile",
+    "difficulty": "medium",
+    "question": "A new agile team asks the project manager to assign every backlog item individually. What should the project manager do to develop the team?",
+    "options": [
+      "Coach the team to plan and self-organize within agreed constraints",
+      "Assign items permanently according to individual productivity",
+      "Ask the product owner to manage individual assignments",
+      "Remove planning meetings until the team becomes experienced"
+    ],
+    "answer": 0,
+    "explanation": "Coaching supports self-management while keeping accountability and constraints clear.",
+    "type": "single",
+    "ar": {
+      "question": "طلب فريق أجايل جديد من مدير المشروع توزيع كل عنصر من قائمة الأعمال على الأفراد بنفسه. ماذا يفعل لتطوير الفريق؟",
+      "options": [
+        "يدرّب الفريق على التخطيط والتنظيم الذاتي ضمن القيود المتفق عليها",
+        "يوزع العناصر دائماً حسب إنتاجية كل فرد",
+        "يطلب من مالك المنتج إدارة توزيع المهام الفردية",
+        "يلغي اجتماعات التخطيط حتى يكتسب الفريق الخبرة"
+      ],
+      "explanation": "يدعم التدريب التنظيم الذاتي مع إبقاء المسؤوليات والقيود واضحة."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-004",
+    "task": "people-4",
+    "domain": "people",
+    "approach": "predictive",
+    "difficulty": "hard",
+    "question": "A municipal permit officer becomes influential after a project changes its construction method. The officer was not identified during initiation. What should the project manager do first?",
+    "options": [
+      "Send the existing weekly report to the officer",
+      "Request the sponsor to replace the permit officer",
+      "Wait until a permit is rejected",
+      "Analyze the new stakeholder and update the engagement approach"
+    ],
+    "answer": 3,
+    "explanation": "Stakeholder identification and analysis are ongoing; the engagement approach must reflect changed influence and needs.",
+    "type": "single",
+    "ar": {
+      "question": "أصبح مسؤول التصاريح البلدية مؤثراً بعد تغيير طريقة تنفيذ مشروع إنشائي، ولم يُحدد ضمن أصحاب المصلحة عند البدء. ماذا يفعل مدير المشروع أولاً؟",
+      "options": [
+        "يرسل التقرير الأسبوعي الحالي للمسؤول",
+        "يطلب من الراعي استبدال مسؤول التصاريح",
+        "ينتظر رفض أحد التصاريح",
+        "يحلل صاحب المصلحة الجديد ويحدث أسلوب إشراكه"
+      ],
+      "explanation": "تحديد أصحاب المصلحة وتحليلهم عملية مستمرة، ويجب أن يعكس أسلوب الإشراك التغير في التأثير والاحتياجات."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-005",
+    "task": "people-5",
+    "domain": "people",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "A sponsor expects automated approval in the first release, but the agreed release plan includes manual review. Which action best aligns expectations?",
+    "options": [
+      "Review the agreed outcomes and constraints together, then agree on a feasible release expectation",
+      "Promise the automated feature and discuss capacity later",
+      "Ask developers to add automation without reprioritization",
+      "Avoid showing the release plan until delivery"
+    ],
+    "answer": 0,
+    "explanation": "Transparent alignment on scope, value and capacity is preferable to unilateral promises.",
+    "type": "single",
+    "ar": {
+      "question": "يتوقع الراعي اعتماداً آلياً في الإصدار الأول، بينما تتضمن خطة الإصدار المتفق عليها مراجعة يدوية. ما الإجراء الأنسب لمواءمة التوقعات؟",
+      "options": [
+        "يراجع النتائج والقيود المتفق عليها مع الراعي ثم يتفق معه على توقع واقعي للإصدار",
+        "يعد بالخاصية الآلية ويناقش القدرة لاحقاً",
+        "يطلب من المطورين إضافة الأتمتة دون إعادة ترتيب الأولويات",
+        "يتجنب عرض خطة الإصدار حتى التسليم"
+      ],
+      "explanation": "المواءمة الشفافة للنطاق والقيمة والقدرة أفضل من تقديم وعود منفردة."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-006",
+    "task": "people-6",
+    "domain": "people",
+    "approach": "predictive",
+    "difficulty": "hard",
+    "question": "A customer has accepted the technical baseline but repeatedly expresses concern about operational readiness. Which two actions should the project manager take? Select two.",
+    "options": [
+      "Treat technical acceptance as proof of customer satisfaction",
+      "Meet the customer to clarify the unresolved readiness concerns",
+      "Agree on readiness measures and monitor them with the customer",
+      "Defer all discussion until the formal closure meeting"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "Acceptance of technical scope does not establish readiness. Clarifying concerns and jointly tracking measures addresses the expectation gap.",
+    "type": "multi",
+    "ar": {
+      "question": "وافق العميل على خط الأساس التقني لكنه يكرر مخاوفه بشأن الجاهزية التشغيلية. ما الإجراءان اللذان ينبغي لمدير المشروع اتخاذهما؟ اختر إجابتين.",
+      "options": [
+        "يعتبر القبول التقني دليلاً على رضا العميل",
+        "يجتمع بالعميل لتوضيح مخاوف الجاهزية غير المحلولة",
+        "يتفق مع العميل على مقاييس الجاهزية ويتابعها معه",
+        "يؤجل النقاش كله إلى اجتماع الإغلاق الرسمي"
+      ],
+      "explanation": "قبول النطاق التقني لا يثبت الجاهزية. توضيح المخاوف ومتابعة المقاييس بشكل مشترك يعالجان فجوة التوقعات."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-007",
+    "task": "people-7",
+    "domain": "people",
+    "approach": "hybrid",
+    "difficulty": "medium",
+    "question": "A vendor will leave in four weeks. Only its specialists know how to recover a critical integration after a failure. What should the project manager prioritize?",
+    "options": [
+      "Obtain a signed confirmation that the vendor has completed its scope",
+      "Schedule a presentation for senior management",
+      "Arrange paired work, recovery drills and validated handover documentation",
+      "Purchase another support contract without evaluating internal capability"
+    ],
+    "answer": 2,
+    "explanation": "Practical transfer and verification establish that recipients can perform the recovery independently.",
+    "type": "single",
+    "ar": {
+      "question": "سيغادر مورد المشروع بعد أربعة أسابيع، ولا يعرف كيفية استعادة تكامل حرج بعد التعطل إلا مختصوه. ما الذي ينبغي لمدير المشروع إعطاؤه الأولوية؟",
+      "options": [
+        "يحصل على تأكيد موقع بإكمال المورد لنطاقه",
+        "ينظم عرضاً للإدارة العليا",
+        "ينظم عملاً مشتركاً وتمارين استعادة ووثائق تسليم متحققاً منها",
+        "يشتري عقد دعم آخر دون تقييم القدرة الداخلية"
+      ],
+      "explanation": "نقل المعرفة عملياً والتحقق منها يثبتان قدرة المستلمين على الاستعادة باستقلالية."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-008",
+    "task": "people-8",
+    "domain": "people",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "Executives need monthly decisions, remote developers need daily coordination, and a regulator needs controlled evidence. A single weekly email is failing all three groups. What should the project manager do?",
+    "options": [
+      "Increase the length of the weekly email",
+      "Require every stakeholder to attend daily stand-ups",
+      "Move every communication to an informal chat channel",
+      "Tailor communication channels, cadence and access to each audience"
+    ],
+    "answer": 3,
+    "explanation": "Communication should be tailored to stakeholder needs, decision timing and information controls.",
+    "type": "single",
+    "ar": {
+      "question": "يحتاج التنفيذيون إلى قرارات شهرية، والمطورون عن بعد إلى تنسيق يومي، والجهة التنظيمية إلى أدلة مضبوطة. لا تلبي رسالة أسبوعية واحدة احتياجات أي مجموعة. ماذا يفعل مدير المشروع؟",
+      "options": [
+        "يزيد طول الرسالة الأسبوعية",
+        "يلزم كل أصحاب المصلحة بالاجتماعات اليومية",
+        "ينقل كل الاتصالات لقناة محادثة غير رسمية",
+        "يخصص قنوات الاتصال وتواترها وصلاحيات الوصول لكل فئة"
+      ],
+      "explanation": "ينبغي تخصيص الاتصال حسب احتياجات أصحاب المصلحة وتوقيت القرارات وضوابط المعلومات."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-009",
+    "task": "process-1",
+    "domain": "process",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "A hospital expansion uses fixed construction milestones and iterative clinical software releases. The two workstreams share an integration environment. What is the best planning approach?",
+    "options": [
+      "Manage both streams as independent projects with no shared dependencies",
+      "Create an integrated delivery plan with coordinated interfaces and checkpoints",
+      "Require all software requirements to be fixed before any construction",
+      "Replace construction milestones with a single product backlog"
+    ],
+    "answer": 1,
+    "explanation": "An integrated hybrid plan respects each approach while actively coordinating shared dependencies.",
+    "type": "single",
+    "ar": {
+      "question": "يستخدم مشروع توسعة مستشفى معالم إنشائية ثابتة وإصدارات برمجية سريرية تكرارية. يشترك مسارا العمل في بيئة تكامل واحدة. ما أفضل أسلوب للتخطيط؟",
+      "options": [
+        "يدير المسارين كمشروعين مستقلين بلا اعتماديات مشتركة",
+        "يضع خطة تسليم متكاملة بواجهات ونقاط تحقق منسقة",
+        "يلزم بتثبيت جميع متطلبات البرمجيات قبل الإنشاء",
+        "يستبدل المعالم الإنشائية بقائمة أعمال منتج واحدة"
+      ],
+      "explanation": "تحترم الخطة الهجينة المتكاملة كل منهج وتنسق الاعتماديات المشتركة بصورة فعالة."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-010",
+    "task": "process-2",
+    "domain": "process",
+    "approach": "agile",
+    "difficulty": "hard",
+    "question": "An agile team discovers that a requested dashboard filter is not necessary for the outcome agreed for the next release. The requester insists it is small. What should happen?",
+    "options": [
+      "Let a developer add it without recording it",
+      "Reject it permanently because it was not in the original plan",
+      "Ask the product owner to evaluate and order it against other backlog work",
+      "Add it to the current iteration and shorten testing"
+    ],
+    "answer": 2,
+    "explanation": "The product owner evaluates value and priority rather than treating small requests as automatically authorized work.",
+    "type": "single",
+    "ar": {
+      "question": "اكتشف فريق أجايل أن مرشحاً مطلوباً في لوحة المؤشرات غير ضروري لتحقيق نتيجة الإصدار القادم المتفق عليها. يصر مقدم الطلب على أن حجمه صغير. ماذا ينبغي أن يحدث؟",
+      "options": [
+        "يسمح لمطور بإضافته دون تسجيله",
+        "يرفضه نهائياً لأنه لم يكن في الخطة الأصلية",
+        "يطلب من مالك المنتج تقييمه وترتيبه مقارنة بالأعمال الأخرى",
+        "يضيفه للتكرار الحالي ويقلص الاختبارات"
+      ],
+      "explanation": "يقيّم مالك المنتج القيمة والأولوية بدلاً من اعتبار الطلبات الصغيرة أعمالاً مصرحاً بها تلقائياً."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-011",
+    "task": "process-3",
+    "domain": "process",
+    "approach": "agile",
+    "difficulty": "hard",
+    "question": "A team can release a low-risk feature that saves customers time this month, or hold it until a larger unrelated feature is ready next quarter. Deployment constraints permit either choice. What should guide the decision?",
+    "options": [
+      "Compare incremental benefits, costs and risks with the product owner",
+      "Wait for the larger release to maximize the feature count",
+      "Release every finished item regardless of business impact",
+      "Choose the option that makes the sprint velocity higher"
+    ],
+    "answer": 0,
+    "explanation": "Value-based delivery considers when benefits are realized as well as cost and risk, not just output volume.",
+    "type": "single",
+    "ar": {
+      "question": "يستطيع الفريق إصدار خاصية منخفضة المخاطر توفر وقت العملاء هذا الشهر أو تأجيلها حتى جاهزية خاصية أكبر غير مرتبطة بها في الربع القادم. تسمح قيود النشر بالخيارين. ما أساس القرار؟",
+      "options": [
+        "يقارن المنافع التدريجية والتكاليف والمخاطر مع مالك المنتج",
+        "ينتظر الإصدار الأكبر لزيادة عدد الخصائص",
+        "يصدر كل عنصر مكتمل بغض النظر عن أثره التجاري",
+        "يختار ما يرفع سرعة السبرنت"
+      ],
+      "explanation": "يراعي التسليم القائم على القيمة توقيت تحقق المنافع إلى جانب التكلفة والمخاطر، وليس حجم المخرجات فقط."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-012",
+    "task": "process-4",
+    "domain": "process",
+    "approach": "predictive",
+    "difficulty": "hard",
+    "question": "A shared security specialist is allocated to two critical activities in different projects on the same dates. What should the project manager do first?",
+    "options": [
+      "Hire a replacement before discussing the conflict",
+      "Remove the security review from the schedule",
+      "Tell the specialist to work overtime without approval",
+      "Assess schedule impacts and negotiate resource priorities with the relevant managers"
+    ],
+    "answer": 3,
+    "explanation": "Resource conflicts require impact analysis and coordination with the people authorized to allocate resources.",
+    "type": "single",
+    "ar": {
+      "question": "تم تخصيص مختص أمن مشترك لنشاطين حرجين في مشروعين مختلفين في التواريخ نفسها. ماذا يفعل مدير المشروع أولاً؟",
+      "options": [
+        "يوظف بديلاً قبل مناقشة التعارض",
+        "يحذف المراجعة الأمنية من الجدول",
+        "يطلب من المختص العمل الإضافي دون موافقة",
+        "يقيّم آثار الجدول ويتفاوض بشأن أولويات الموارد مع المديرين المعنيين"
+      ],
+      "explanation": "تتطلب تعارضات الموارد تحليل الأثر والتنسيق مع المخولين بتخصيص الموارد."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-013",
+    "task": "process-5",
+    "domain": "process",
+    "approach": "predictive",
+    "difficulty": "hard",
+    "question": "A supplier offers an attractive substitute for a specified component. The substitute changes maintenance requirements, and the fixed-price contract specifies a formal modification procedure. What should the project manager do?",
+    "options": [
+      "Approve the substitution informally because price is unchanged",
+      "Evaluate technical and lifecycle implications and follow the contract modification procedure",
+      "Reject the substitute without assessing it",
+      "Direct procurement to pay the invoice before a decision"
+    ],
+    "answer": 1,
+    "explanation": "A substitution affecting requirements must be evaluated and authorized through the contractual process.",
+    "type": "single",
+    "ar": {
+      "question": "عرض مورد بديلاً جذاباً لمكوّن محدد. يغير البديل متطلبات الصيانة، وينص العقد ثابت السعر على إجراء رسمي للتعديل. ماذا يفعل مدير المشروع؟",
+      "options": [
+        "يوافق شفهياً لأن السعر لم يتغير",
+        "يقيّم الآثار التقنية وآثار دورة الحياة ويتبع إجراء تعديل العقد",
+        "يرفض البديل دون تقييمه",
+        "يوجه المشتريات لدفع الفاتورة قبل القرار"
+      ],
+      "explanation": "يجب تقييم البديل المؤثر في المتطلبات واعتماده وفق الإجراءات التعاقدية."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-014",
+    "task": "process-6",
+    "domain": "process",
+    "approach": "predictive",
+    "difficulty": "medium",
+    "question": "At a control point, earned value is SAR 720,000 and actual cost is SAR 800,000. What does the cost performance index indicate?",
+    "options": [
+      "CPI 1.11; cost efficiency is favorable",
+      "CPI 0.90; the project is behind schedule",
+      "CPI 0.90; cost efficiency is unfavorable",
+      "CPI 1.11; the project is over budget"
+    ],
+    "answer": 2,
+    "explanation": "CPI = EV / AC = 720,000 / 800,000 = 0.90. Each riyal spent earns 0.90 riyal of planned value. CPI does not measure schedule performance.",
+    "type": "single",
+    "ar": {
+      "question": "عند نقطة رقابية بلغت القيمة المكتسبة 720,000 ريال والتكلفة الفعلية 800,000 ريال. ماذا يشير مؤشر أداء التكلفة؟",
+      "options": [
+        "المؤشر 1.11 وكفاءة التكلفة جيدة",
+        "المؤشر 0.90 والمشروع متأخر زمنياً",
+        "المؤشر 0.90 وكفاءة التكلفة غير مواتية",
+        "المؤشر 1.11 والمشروع يتجاوز الميزانية"
+      ],
+      "explanation": "مؤشر أداء التكلفة = القيمة المكتسبة ÷ التكلفة الفعلية = 0.90. كل ريال يُنفق يحقق 0.90 ريال من القيمة المخططة. المؤشر لا يقيس أداء الجدول."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-015",
+    "task": "process-7",
+    "domain": "process",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "A system passes functional tests, but its error rate rises sharply under expected peak usage. The release deadline is approaching. What should the project manager do?",
+    "options": [
+      "Assess the failure against quality criteria and address it through the agreed quality process",
+      "Release the system because all functional tests passed",
+      "Reduce the simulated load until the tests pass",
+      "Ask users to accept the risk without presenting evidence"
+    ],
+    "answer": 0,
+    "explanation": "Quality includes relevant nonfunctional requirements; deadline pressure does not override agreed acceptance criteria.",
+    "type": "single",
+    "ar": {
+      "question": "اجتاز نظام الاختبارات الوظيفية لكن معدل أخطائه يرتفع بشدة عند ذروة الاستخدام المتوقعة، ويقترب موعد الإصدار. ماذا يفعل مدير المشروع؟",
+      "options": [
+        "يقيّم الإخفاق مقابل معايير الجودة ويعالجه وفق إجراءات الجودة المتفق عليها",
+        "يصدر النظام لأن الاختبارات الوظيفية نجحت",
+        "يخفض الحمل المحاكى حتى تنجح الاختبارات",
+        "يطلب من المستخدمين قبول الخطر دون عرض الأدلة"
+      ],
+      "explanation": "تشمل الجودة المتطلبات غير الوظيفية ذات الصلة، ولا يلغي ضغط الموعد معايير القبول المتفق عليها."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-016",
+    "task": "process-8",
+    "domain": "process",
+    "approach": "predictive",
+    "difficulty": "medium",
+    "question": "Activity A takes 4 days. After A, B takes 6 days and C takes 9 days in parallel. D takes 3 days and can start only after both B and C finish. What is the earliest project completion time?",
+    "options": [
+      "13 days",
+      "19 days",
+      "22 days",
+      "16 days"
+    ],
+    "answer": 3,
+    "explanation": "The longer parallel branch is C, so the controlling path is A–C–D: 4 + 9 + 3 = 16 days.",
+    "type": "single",
+    "ar": {
+      "question": "يستغرق النشاط A أربعة أيام. بعده ينفذ النشاطان B لمدة ستة أيام وC لمدة تسعة أيام بالتوازي. يستغرق D ثلاثة أيام ولا يبدأ إلا بعد انتهاء B وC. ما أقرب مدة لإكمال المشروع؟",
+      "options": [
+        "13 يوماً",
+        "19 يوماً",
+        "22 يوماً",
+        "16 يوماً"
+      ],
+      "explanation": "المسار المتوازي الأطول هو C، لذا المسار الحاكم A ثم C ثم D: 4 + 9 + 3 = 16 يوماً."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-017",
+    "task": "process-9",
+    "domain": "process",
+    "approach": "agile",
+    "difficulty": "hard",
+    "question": "The team completes 90% of planned story points, but the customer adoption metric declines for two releases. What should the project manager do?",
+    "options": [
+      "Celebrate the delivery metric and increase the target",
+      "Review outcome and delivery metrics together and investigate the adoption decline",
+      "Replace adoption with velocity as the success metric",
+      "Report the decline only after the project closes"
+    ],
+    "answer": 1,
+    "explanation": "Output metrics alone cannot demonstrate realized value. Investigating the outcome supports informed corrective action.",
+    "type": "single",
+    "ar": {
+      "question": "ينجز الفريق 90% من نقاط القصص المخطط لها، لكن مؤشر تبني العملاء يتراجع لإصدارين متتاليين. ماذا يفعل مدير المشروع؟",
+      "options": [
+        "يحتفي بمؤشر الإنجاز ويرفع الهدف",
+        "يراجع مؤشرات النتائج والتسليم معاً ويبحث سبب تراجع التبني",
+        "يستبدل مؤشر التبني بالسرعة كمؤشر نجاح",
+        "يبلغ عن التراجع فقط بعد إغلاق المشروع"
+      ],
+      "explanation": "لا تكفي مؤشرات المخرجات وحدها لإثبات القيمة المتحققة. تحليل النتائج يدعم اتخاذ إجراء تصحيحي مستنير."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-018",
+    "task": "process-10",
+    "domain": "process",
+    "approach": "predictive",
+    "difficulty": "hard",
+    "question": "The sponsor accepts all deliverables, but the operational team has not received the runbook or completed required training. What should the project manager do before closing?",
+    "options": [
+      "Close the project and transfer all unresolved obligations verbally",
+      "Keep the project open indefinitely until every future improvement is complete",
+      "Complete and validate the agreed transition and closure activities",
+      "Ask the sponsor to sign a second acceptance form instead of training"
+    ],
+    "answer": 2,
+    "explanation": "Deliverable acceptance is not a substitute for agreed operational transition requirements and closure checks.",
+    "type": "single",
+    "ar": {
+      "question": "قبل الراعي جميع المخرجات، لكن فريق التشغيل لم يتسلم دليل التشغيل ولم يكمل التدريب المطلوب. ماذا يفعل مدير المشروع قبل الإغلاق؟",
+      "options": [
+        "يغلق المشروع وينقل الالتزامات غير المنجزة شفهياً",
+        "يبقي المشروع مفتوحاً حتى إكمال كل تحسين مستقبلي",
+        "يكمل أنشطة الانتقال والإغلاق المتفق عليها ويتحقق منها",
+        "يطلب من الراعي توقيع قبول ثانٍ بدلاً من التدريب"
+      ],
+      "explanation": "قبول المخرجات لا يغني عن متطلبات الانتقال التشغيلي المتفق عليها والتحقق من الإغلاق."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-019",
+    "task": "business-1",
+    "domain": "business",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "Two steering committee members give conflicting instructions that exceed the project manager’s delegated authority. What should the project manager do?",
+    "options": [
+      "Follow the established governance and escalation route to obtain an authorized decision",
+      "Follow whichever member has the larger department",
+      "Implement both instructions and resolve conflicts later",
+      "Ask the delivery team to vote on the instructions"
+    ],
+    "answer": 0,
+    "explanation": "Governance establishes decision rights and escalation routes when a decision exceeds delegated authority.",
+    "type": "single",
+    "ar": {
+      "question": "أصدر عضوان في اللجنة التوجيهية تعليمات متعارضة تتجاوز صلاحيات مدير المشروع المفوضة. ماذا يفعل مدير المشروع؟",
+      "options": [
+        "يتبع مسار الحوكمة والتصعيد المعتمد للحصول على قرار مخول",
+        "يتبع العضو صاحب الإدارة الأكبر",
+        "ينفذ التعليمات معاً ويحل التعارض لاحقاً",
+        "يطلب من فريق التسليم التصويت على التعليمات"
+      ],
+      "explanation": "تحدد الحوكمة صلاحيات القرار ومسارات التصعيد عند تجاوز القرار للصلاحية المفوضة."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-020",
+    "task": "business-2",
+    "domain": "business",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "A pilot uses production customer records. An internal review finds that access permissions exceed the approved privacy controls. Which two actions should the project manager take? Select two.",
+    "options": [
+      "Continue until the next regular audit",
+      "Restrict the affected access promptly using the approved incident process",
+      "Ask testers to sign an informal promise not to misuse data",
+      "Coordinate with compliance and security to assess, document and remediate the breach of controls"
+    ],
+    "answer": [
+      1,
+      3
+    ],
+    "explanation": "Limit exposure and coordinate the formal compliance response; informal promises or delay do not restore required controls.",
+    "type": "multi",
+    "ar": {
+      "question": "يستخدم اختبار تجريبي سجلات عملاء فعلية. كشفت مراجعة داخلية أن صلاحيات الوصول تتجاوز ضوابط الخصوصية المعتمدة. ما الإجراءان المناسبان؟ اختر إجابتين.",
+      "options": [
+        "يستمر حتى التدقيق الدوري القادم",
+        "يقيد الوصول المتأثر فوراً وفق إجراءات الحوادث المعتمدة",
+        "يطلب من المختبرين تعهداً غير رسمي بعدم إساءة استخدام البيانات",
+        "ينسق مع الالتزام والأمن لتقييم مخالفة الضوابط وتوثيقها ومعالجتها"
+      ],
+      "explanation": "يجب الحد من التعرض للمخاطر وتنسيق الاستجابة الرسمية للالتزام؛ فالتأخير والتعهدات غير الرسمية لا يعيدان الضوابط المطلوبة."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-021",
+    "task": "business-3",
+    "domain": "business",
+    "approach": "predictive",
+    "difficulty": "hard",
+    "question": "An approved scope baseline excludes a reporting integration. A director asks a developer to add it before tomorrow’s demo. What is the best response?",
+    "options": [
+      "Implement the integration because the director is influential",
+      "Reject the idea without recording it",
+      "Evaluate the request and submit it through the agreed change control process",
+      "Update the baseline to include it before seeking approval"
+    ],
+    "answer": 2,
+    "explanation": "A proposed baseline change must be assessed and authorized before implementation or baseline updates.",
+    "type": "single",
+    "ar": {
+      "question": "يستبعد خط أساس النطاق المعتمد تكاملاً للتقارير. طلب مدير من مطور إضافته قبل عرض الغد. ما أفضل استجابة؟",
+      "options": [
+        "ينفذ التكامل لأن المدير مؤثر",
+        "يرفض الفكرة دون تسجيلها",
+        "يقيّم الطلب ويقدمه عبر إجراءات ضبط التغيير المعتمدة",
+        "يحدث خط الأساس ليشمله قبل طلب الموافقة"
+      ],
+      "explanation": "يجب تقييم التغيير المقترح على خط الأساس واعتماده قبل التنفيذ أو تحديث خط الأساس."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-022",
+    "task": "business-4",
+    "domain": "business",
+    "approach": "agile",
+    "difficulty": "hard",
+    "question": "A team cannot deploy a completed increment because a central platform certificate has expired. The team cannot renew it directly. What should the project manager do?",
+    "options": [
+      "Ask the team to keep retrying deployment until it works",
+      "Reclassify the increment as incomplete and take no further action",
+      "Ask developers to bypass certificate verification",
+      "Coordinate with the platform owner to remove the impediment and track its impact"
+    ],
+    "answer": 3,
+    "explanation": "An active external impediment requires coordination with its owner and visibility of delivery impact.",
+    "type": "single",
+    "ar": {
+      "question": "تعذر على الفريق نشر زيادة مكتملة بسبب انتهاء شهادة منصة مركزية، ولا يملك الفريق صلاحية تجديدها مباشرة. ماذا يفعل مدير المشروع؟",
+      "options": [
+        "يطلب من الفريق تكرار محاولة النشر حتى تنجح",
+        "يعيد تصنيف الزيادة كغير مكتملة ولا يتخذ إجراء آخر",
+        "يطلب من المطورين تجاوز التحقق من الشهادة",
+        "ينسق مع مالك المنصة لإزالة العائق ومتابعة أثره"
+      ],
+      "explanation": "يتطلب العائق الخارجي القائم التنسيق مع الجهة المسؤولة عنه وإظهار أثره في التسليم."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-023",
+    "task": "business-5",
+    "domain": "business",
+    "approach": "predictive",
+    "difficulty": "hard",
+    "question": "A known supplier-delay risk occurs. A preapproved contingency plan specifies an alternate supplier within the project manager’s authority. What should the project manager do?",
+    "options": [
+      "Activate the approved contingency response and update the issue and risk records",
+      "Wait for the next risk review because the risk was previously accepted",
+      "Create a new risk response without reviewing the approved plan",
+      "Close the risk without recording the resulting issue"
+    ],
+    "answer": 0,
+    "explanation": "A triggered risk becomes an issue. An authorized contingency should be executed and the relevant records updated.",
+    "type": "single",
+    "ar": {
+      "question": "تحقق خطر معروف لتأخر المورد. تحدد خطة طوارئ معتمدة مسبقاً مورداً بديلاً ضمن صلاحية مدير المشروع. ماذا يفعل مدير المشروع؟",
+      "options": [
+        "يفعّل استجابة الطوارئ المعتمدة ويحدث سجلي المشكلات والمخاطر",
+        "ينتظر المراجعة التالية لأن الخطر قُبل سابقاً",
+        "ينشئ استجابة جديدة دون مراجعة الخطة المعتمدة",
+        "يغلق الخطر دون تسجيل المشكلة الناتجة"
+      ],
+      "explanation": "الخطر المتحقق يصبح مشكلة قائمة. تُنفذ خطة الطوارئ المصرح بها وتُحدث السجلات ذات الصلة."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-024",
+    "task": "business-6",
+    "domain": "business",
+    "approach": "agile",
+    "difficulty": "medium",
+    "question": "Retrospectives repeatedly identify long review queues, but the team has not tested any improvement. What should the project manager encourage?",
+    "options": [
+      "Stop retrospectives until reviews become faster",
+      "Agree on a small improvement experiment and measure its effect",
+      "Set a target for more story points without changing the process",
+      "Transfer responsibility for review queues to the sponsor"
+    ],
+    "answer": 1,
+    "explanation": "Continuous improvement requires actionable experiments and feedback, not only identification of recurring problems.",
+    "type": "single",
+    "ar": {
+      "question": "تحدد الاجتماعات الاسترجاعية مراراً طول طوابير المراجعة، لكن الفريق لم يختبر أي تحسين. ماذا ينبغي لمدير المشروع تشجيعه؟",
+      "options": [
+        "يوقف الاجتماعات الاسترجاعية حتى تتسارع المراجعات",
+        "يتفق على تجربة تحسين صغيرة ويقيس أثرها",
+        "يضع هدفاً لزيادة نقاط القصص دون تغيير العملية",
+        "ينقل مسؤولية طوابير المراجعة للراعي"
+      ],
+      "explanation": "يتطلب التحسين المستمر تجارب قابلة للتنفيذ وتغذية راجعة، لا مجرد تحديد المشكلات المتكررة."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-025",
+    "task": "business-7",
+    "domain": "business",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "A new procurement platform is ready, but local purchasing teams fear losing autonomy and continue using spreadsheets. What should the project manager do?",
+    "options": [
+      "Disable all spreadsheets immediately without assessing operations",
+      "Treat adoption as outside the project because the platform works",
+      "Assess readiness and concerns with change leaders, then tailor adoption support",
+      "Request a larger technology budget to add unrelated features"
+    ],
+    "answer": 2,
+    "explanation": "Organizational change requires assessing readiness and addressing barriers to adoption, in coordination with change leaders.",
+    "type": "single",
+    "ar": {
+      "question": "أصبحت منصة مشتريات جديدة جاهزة، لكن فرق المشتريات المحلية تخشى فقدان استقلاليتها وتواصل استخدام الجداول. ماذا يفعل مدير المشروع؟",
+      "options": [
+        "يعطل جميع الجداول فوراً دون تقييم العمليات",
+        "يعتبر التبني خارج المشروع لأن المنصة تعمل",
+        "يقيّم الجاهزية والمخاوف مع قادة التغيير ثم يخصص دعم التبني",
+        "يطلب ميزانية تقنية أكبر لإضافة خصائص غير مرتبطة"
+      ],
+      "explanation": "يتطلب التغيير المؤسسي تقييم الجاهزية ومعالجة عوائق التبني بالتنسيق مع قادة التغيير."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  },
+  {
+    "id": "preplab-b001-026",
+    "task": "business-8",
+    "domain": "business",
+    "approach": "hybrid",
+    "difficulty": "hard",
+    "question": "A new government incentive could significantly increase the value of an energy project if an optional feature is delivered before a filing deadline. What should the project manager do first?",
+    "options": [
+      "Implement the feature immediately because the incentive increases value",
+      "Ignore the incentive because it was not part of the original plan",
+      "Cancel the current release and commit to the new feature",
+      "Assess eligibility, benefits, deadline and delivery impacts with relevant stakeholders"
+    ],
+    "answer": 3,
+    "explanation": "An external opportunity should be assessed for value, feasibility and impact before reprioritization or formal change.",
+    "type": "single",
+    "ar": {
+      "question": "قد يزيد حافز حكومي جديد قيمة مشروع طاقة بدرجة كبيرة إذا سُلّمت خاصية اختيارية قبل موعد تقديم الطلب. ماذا يفعل مدير المشروع أولاً؟",
+      "options": [
+        "ينفذ الخاصية فوراً لأن الحافز يزيد القيمة",
+        "يتجاهل الحافز لأنه لم يكن ضمن الخطة الأصلية",
+        "يلغي الإصدار الحالي ويلتزم بالخاصية الجديدة",
+        "يقيّم الأهلية والمنافع والموعد وآثار التسليم مع أصحاب المصلحة المعنيين"
+      ],
+      "explanation": "ينبغي تقييم الفرصة الخارجية من حيث القيمة والجدوى والأثر قبل إعادة ترتيب الأولويات أو إجراء تغيير رسمي."
+    },
+    "source": "Original practice item; aligned to PMI PMP ECO July 2026"
+  }
+]
