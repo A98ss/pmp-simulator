@@ -1,35 +1,3 @@
-name: Deploy PMP Simulator
-on:
-  push:
-    branches: [main]
-  workflow_dispatch:
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-concurrency:
-  group: pages
-  cancel-in-progress: false
-jobs:
-  deploy:
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - name: Bundle and validate question bank
-        run: |
-          python3 - <<'PY'
-          import urllib.request, json, re
-          from pathlib import Path
-          base = 'https://raw.githubusercontent.com/Sviless/pmp-2026-study-hub/501eb3426d243e40bec08a08ebd84b413bc076cb/'
-          def download(path):
-              with urllib.request.urlopen(base + path, timeout=60) as r:
-                  return r.read().decode('utf-8')
-          names = ['eco.js','cases.js','questions-people.js','questions-process.js','questions-business.js']
-          license_text = download('LICENSE')
           scripts = ['/*\n' + license_text.replace('*/','* /') + '\n*/'] + [download('js/data/' + name) for name in names]
           for file in sorted(Path('questions').glob('*.json')):
               rows = json.loads(file.read_text(encoding='utf-8'))
@@ -67,7 +35,7 @@ jobs:
           Path('site/LICENSE').write_text(license_text,encoding='utf-8')
           PY
           node bank-check.js
-           - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: site
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
@@ -79,4 +47,3 @@ jobs:
         id: deployment
         with:
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
-
